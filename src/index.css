@@ -1,0 +1,26 @@
+.sonu{
+  text-align: center;
+  font-size: 2em;
+  font-weight: bold;
+
+}
+.manu1{
+  text-align: center;
+
+}
+.manu{
+  height: 30px;
+  width: 100px;
+  color: white;
+  background-color: blue;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+.laddu{
+  height: 30px;
+  width: 100px;
+  color: white;
+  background-color: blue;
+  border-radius: 10px;
+  margin-right: 10px;
+}
